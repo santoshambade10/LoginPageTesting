@@ -1,0 +1,41 @@
+body{
+    font-family:Arial, sans-serif;
+    background-color: #eef2f7;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+.login-box{
+    background-color: white;
+
+    width: 300px;
+    padding: 30px;
+
+    border-radius: 12px;
+    text-align: center;
+
+    box-shadow: 0 4px 15px #cccccc;
+
+}
+
+input{
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+
+    box-sizing: border-box;
+}
+
+button{
+    width: 100%;
+    padding:12px;
+
+    background-color: #2563eb;
+    color:white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
